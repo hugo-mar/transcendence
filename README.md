@@ -1,4 +1,4 @@
-# Transcendence — 42Bet
+# Transcendence
 
 **Full-stack team project · My role: Project Manager & Backend Developer**  
 42 Lisboa | June–December 2026
